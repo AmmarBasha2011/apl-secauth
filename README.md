@@ -1118,4 +1118,6 @@ pip install aiohttp certifi cffi charset_normalizer cryptography idna jinja2 jso
 
 ## الرخصة
 
-PSF-2.0. المكتبة دي مكتوبة لـ APL، وAPL نفسها مبنية على Python ومرخّصة بنفس رخصة Python.
+كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
+
+المكتبة بتستدعي aiohttp، certifi، cffi، charset_normalizer، cryptography، idna، jinja2، jsonschema، jsonschema_specifications، jwt، pycparser، referencing، sniffio، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
