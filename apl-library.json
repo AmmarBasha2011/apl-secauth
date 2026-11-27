@@ -1,0 +1,30 @@
+{
+  "name": "secauth",
+  "version": "1.0.0",
+  "title": "مكتبة secauth للغة APL",
+  "description": "كلمات عربية للغة APL تلف aiohttp, certifi, cffi, charset_normalizer, cryptography, idna, jinja2, jsonschema, jsonschema_specifications, jwt, pycparser, referencing, sniffio.",
+  "entry": "secauth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiohttp",
+    "certifi",
+    "cffi",
+    "charset_normalizer",
+    "cryptography",
+    "idna",
+    "jinja2",
+    "jsonschema",
+    "jsonschema_specifications",
+    "jwt",
+    "pycparser",
+    "referencing",
+    "sniffio"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "secauth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-secauth"
+}
