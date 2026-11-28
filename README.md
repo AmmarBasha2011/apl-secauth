@@ -19,7 +19,7 @@
 المكتبة بتلف حزمة Python اسمها aiohttp، certifi، cffi، charset_normalizer، cryptography، idna، jinja2، jsonschema، jsonschema_specifications، jwt، pycparser، referencing، sniffio، فلازم تكون متسطبة:
 
 ```
-pip install aiohttp certifi cffi charset_normalizer cryptography idna jinja2 jsonschema jsonschema_specifications jwt pycparser referencing sniffio
+pip install aiohttp certifi cffi charset_normalizer cryptography idna jinja2 jsonschema jsonschema_specifications PyJWT pycparser referencing sniffio
 ```
 
 ## الكلمات اللي بتضيفها

@@ -16,7 +16,7 @@
     "jinja2",
     "jsonschema",
     "jsonschema_specifications",
-    "jwt",
+    "PyJWT",
     "pycparser",
     "referencing",
     "sniffio"
