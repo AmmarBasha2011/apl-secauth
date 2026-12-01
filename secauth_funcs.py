@@ -1364,7 +1364,6 @@ SECA_CONSTS = {
     "دالة_نداء_معطيات": "pycparser.c_ast.FuncCall.args",
     "ديناميكي_مرساة_اسم": "referencing.jsonschema.DynamicAnchor.name",
     "ديناميكي_مرساة_مورد": "referencing.jsonschema.DynamicAnchor.resource",
-    "رمز_N": "jinja2.lexer.TOKEN_NE",
     "رمز_أضف": "jinja2.lexer.TOKEN_ADD",
     "رمز_أنبوب": "jinja2.lexer.TOKEN_PIPE",
     "رمز_إسناد": "jinja2.lexer.TOKEN_ASSIGN",
