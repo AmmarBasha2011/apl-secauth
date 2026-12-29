@@ -1,3 +1,5 @@
+Last updated: 2026-11-30
+
 # مكتبة secauth للغة APL
 
 كلمات عربية للغة APL تلف aiohttp, certifi, cffi, charset_normalizer, cryptography, idna, jinja2, jsonschema, jsonschema_specifications, jwt, pycparser, referencing, sniffio.
